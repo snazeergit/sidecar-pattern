@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: book-service
-          image: book-service:4.0
+          image: book-service:1.0
           imagePullPolicy: IfNotPresent
           volumeMounts:
             - name: log-volume
@@ -22,7 +22,7 @@ spec:
           ports:
             - containerPort: 8080
         - name: sidecar-service
-          image: sidecar-service:4.0
+          image: sidecar-service:1.0
           imagePullPolicy: IfNotPresent
           volumeMounts:
             - name: log-volume
